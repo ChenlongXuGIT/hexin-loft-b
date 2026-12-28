@@ -95,6 +95,8 @@ dialog dd,dialog p,dialog .tip{font-size:14px}
 #modelStatus{position:absolute;top:82px;left:50%;transform:translateX(-50%);z-index:3;color:var(--green);background:#fff;border:1px solid #1b62582c;box-shadow:var(--shade);opacity:1;padding:7px 14px;border-radius:18px;font-size:13px}
 #modelStatus:disabled{background:#edf7f3;color:#32594e;cursor:default}
 @media(max-width:940px){
+ /* Keep the closed furniture drawer out of the phone's scrollable area. */
+ main{overflow:hidden;overflow:clip}
  .top .cal,.top>[data-act=help],.linecut{display:none}
  #saveMenu .smallOnly{display:flex}
  #saveMenu{right:12px;top:52px}
